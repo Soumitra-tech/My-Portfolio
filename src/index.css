@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* basic page styles */
+body { @apply bg-white text-gray-900; }
+
+html {
+  scroll-behavior: smooth;
+}
